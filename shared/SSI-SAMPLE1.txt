@@ -1,0 +1,5 @@
+The file was blocked since it contained data that is not allowed to be downloaded.
+----------------------------------------------------------------------------------
+Original file name: SSI SAMPLE 1.pdf
+Original file size in bytes: 51135
+Original file sha256 checksum: 31ee36dcbd1b758b467d3048c79ba1a7fcc906b9429fa8efa738036d725b6051
